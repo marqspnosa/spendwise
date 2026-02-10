@@ -1,6 +1,7 @@
 import React from 'react';
 import { View, Text, Image, TouchableOpacity, StyleSheet } from 'react-native';
-import { tailwind } from 'twrnc';
+import tw from 'twrnc';
+const tailwind = (...args) => tw.style(...args);
 
 const Profile = () => {
   const user = {
@@ -8,7 +9,6 @@ const Profile = () => {
     email: 'spnosa@gmail.com',
     profilePicture: 'https://randomuser.me/api/portraits/men/1.jpg',
   };
-
   const handleLogout = () => {
     alert('Logged out!');
   };
@@ -39,7 +39,6 @@ const Profile = () => {
     </View>
   );
 };
-
 export default Profile;
 
 const styles = StyleSheet.create({});
